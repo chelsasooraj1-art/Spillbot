@@ -1,0 +1,13 @@
+{
+  "name": "spillbot",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "SpillBot: QR spill reporting and robot dispatch (Team 13)",
+  "scripts": {
+    "dev": "node dev-server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
